@@ -62,8 +62,9 @@
 
 ![](https://s323vla.storage.yandex.net/rdisk/29a7cf2db95d6a9043843ccebcd1384fd23279b12f261fbaedacaed7a596a573/5fc6f04c/-f_y0Kd48G83p_xad2c-cMWqTQhO6O6Eo8z7Wud4sfOzY-Emg6qo4-Rw1pdn8drgNkmV26hZ41OZNhyMBViCMw==?uid=0&filename=4.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=33038&hid=9fb30b85ea2316f881229b97b7c08705&media_type=image&tknv=v2&etag=997f1f14fa3a53ef4018152580940e96&rtoken=kb2q8rc8NgMM&force_default=no&ycrid=na-64a94c5d03f2ed94430a8b9ed8d523a4-downloader24f&ts=5b5715023ab00&s=86ca6bc555aeaadb35db3851fe0a274e78424e3804176a24ee4538bddf53cbdb&pb=U2FsdGVkX18ljrKoUO025CDftJ4zrZrr6138Q1qgmcfpkH9Cx7ZNTu43nsEDA221gg1dCjh0566Hy3IS1vwfybD_fnNkiGn_jm4sagzhHf4)
 
-### Add
+### Additional:
 * Known issue
     *  _Using ctrl+z instantly after generation may crash blender. Please save your scene in time_
     *  _Sometimes "Apply changes" failed first time, please try it again_
     *  _This is a beta version, if you find an issue, email me at liubushkin.denis@gmail.com_
+    *  _Blender versions 2.83+, 2.9+_
