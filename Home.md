@@ -46,7 +46,7 @@
 * Adjust shader with sliders
 * Select tyre for adjust tyre and disk for adjust disk  
     *  _separate materials for tyre and disk_ 
-    *  _but some parameters are related (dirt, dust, wet)_  
+    *  _but some parameters are related (dirt, dust, wet, tint)_  
 * Click **Save Disk material** or **Save Tyre material** to make material unique and save it  
     *  _may adjust each unique material for few wheels_
     *  _edit "Tyre seams" in tyre material_
