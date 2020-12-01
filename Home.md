@@ -1,9 +1,12 @@
-Welcome to the BlenderWheelGen wiki!
-Installation:
-- Open menu "Edit" > "Preferences" > "Add-ons" > "Install"
-- Find WheelGen.zip in file browser and click "Install Add-on"
-- Click on checkbox for activate addon
-- Check Wheel-menu on sidebar
+## Welcome to the Blender Wheel Generator wiki!
+
+### Installation:
+Open menu "Edit" > "Preferences" > "Add-ons" > "Install"
+Find WheelGen.zip in file browser and click "Install Add-on"
+Click on checkbox for activate addon
+Check Wheel-menu on sidebar
+
+![](https://yadi.sk/i/iQKDKXlJ1cw75Q.jpg)
 
 - Generate random wheel
 - Configure shape parameters
