@@ -34,7 +34,7 @@ Wheel Generator - blender addon for fast and easily generate unique wheels with 
     *  _switch on modifiers for best tyre and disk shading_
     *  _adjust modifiers and angles to get more sharper or more round disk edges_
 
-![](https://raw.githubusercontent.com/p47p47/cheats-repository/master/github/WheelGenGuidePics/3.jpg)
+![](https://raw.githubusercontent.com/p47p47/cheats-repository/master/github/WheelGenGuidePics/5.jpg)
 
 * **Repeat last wheel** to make same wheel and edit it
     *  _it show up after save previous wheel_
@@ -57,10 +57,10 @@ Wheel Generator - blender addon for fast and easily generate unique wheels with 
  
  
 
+![](https://raw.githubusercontent.com/p47p47/cheats-repository/master/github/WheelGenGuidePics/3.jpg)
+
+
 ![](https://raw.githubusercontent.com/p47p47/cheats-repository/master/github/WheelGenGuidePics/4.jpg)
-
-
-![](https://raw.githubusercontent.com/p47p47/cheats-repository/master/github/WheelGenGuidePics/5.jpg)
 
 ***
 
