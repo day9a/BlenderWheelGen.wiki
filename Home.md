@@ -11,7 +11,7 @@ Wheel Generator - blender addon for fast and easily generate unique wheels with 
 
 ![](https://s112vla.storage.yandex.net/rdisk/b4289cf47a226e46bbe67689a2075686933d13101e31292d59cc008551eb1616/5fc6e175/-f_y0Kd48G83p_xad2c-cOXnzGlNblymesof7P4S0TX4NXetYh5eG7z775p9mvL-gbWXOo3vFDGopmMpzeKljw==?uid=0&filename=1.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=13878&hid=ba1228bdf7d6f452530186475d80ff1b&media_type=image&tknv=v2&etag=f472248462d8e9153b67ff8724d8d533&rtoken=FnUHV86KQu2J&force_default=no&ycrid=na-b321d602e03a9960e593765f6e5ddbaf-downloader11e&ts=5b5706db38740&s=5f87f4bf7ec610bee069b7be0fc54e8226a74810c46c733519be0aea28636972&pb=U2FsdGVkX1-5YoNhjT9MSX6FuPjbiCVem4014abIBzPYPJPOZ7zjc_o7eh4GMvVWz4Qr6cvA61oVlO5gcB5nH9AkHSlyM2Yrc6I3yTP4r8c)
 
-* Getting started video: https://www.youtube.com/watch?v=d8MG1HNGvxU
+* Getting started video: https://www.youtube.com/watch?v=ePZPkxoUPiI
 
 ***
 
