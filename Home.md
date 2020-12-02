@@ -67,7 +67,7 @@ Wheel Generator - blender addon for fast and easily generate unique wheels with 
 ### Additional:
 * Blender versions 2.83+, 2.9+
 * Direction of rotation x+ (forward)
-* Known issue
+* Known issues:
     *  _Using ctrl+z instantly after generation may crash blender. Please save your scene in time_
     *  _Sometimes "Apply changes" failed first time, please try it again_
 * This is a beta version, if you find an issue, email me at liubushkin.denis@gmail.com
