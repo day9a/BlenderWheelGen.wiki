@@ -22,7 +22,6 @@
     *  _use manual input into sliders allow out of range value_
 * **Apply changes** to change shape
 * **Save in scene** or just move out wheel from center to save 
-    *  _or may be renamed to save_
     *  _cannot edit geometry after save_
 
 ![wheel menu](https://s576sas.storage.yandex.net/rdisk/752c0073421f127715f688a87abe5c3e5572b8d21c84d6a037a597b48f99365e/5fc6e251/-f_y0Kd48G83p_xad2c-cC2cA5TFRmeohyi51w_2pGM3UO9Yl2Ynr8gf4NGI-OXv9YCdlNsyCNDuDyUQDtB_uQ==?uid=0&filename=2.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=27913&hid=b972446509893527ab82260b42b472fc&media_type=image&tknv=v2&etag=e4d12a118d90535094ea8616ecf3f2ba&rtoken=M1JjG1pIvNOY&force_default=no&ycrid=na-a718474cec69eb7006c9152c888c91e7-downloader16h&ts=5b5707ad07640&s=f31e74e8c5bd60e8d6d7bd5dcf06fba0458525b01f9fe69574a5f915cc488760&pb=U2FsdGVkX1-3xNJSRB7JyMrDiIRbsZILrwiaDAuFWfqrqZrQ7cLfQlfDzhLBrinVNTFLnWKNRHyMBtaoA1NnY0_FcRy4Y2ceGqon8FtzRK0)
