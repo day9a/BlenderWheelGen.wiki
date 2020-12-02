@@ -69,4 +69,5 @@
     *  _Using ctrl+z instantly after generation may crash blender. Please save your scene in time_
     *  _Sometimes "Apply changes" failed first time, please try it again_
     *  _This is a beta version, if you find an issue, email me at liubushkin.denis@gmail.com_
+    *  _direction of rotation x+ (forward)_
     *  _Blender versions 2.83+, 2.9+_
