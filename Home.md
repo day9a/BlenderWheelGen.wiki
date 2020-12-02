@@ -1,6 +1,6 @@
 ## Welcome to the Blender Wheel Generator guide!
 
-**Wheel Generator - blender addon for fast and easily generate unique wheels with user customization.**
+Wheel Generator - blender addon for fast and easily generate unique wheels with user customization. This project was started from funny idea is try to pack maximum variety wheel disk in one script, but it turned to be a little harder than one script.
 
 
 ### Installation:
