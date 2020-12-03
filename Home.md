@@ -72,7 +72,7 @@ Wheel Generator - blender addon for fast and easily generate unique wheels with 
         *  _tyres types: sport, unroad_
         *  _disks types: sport, military, ski-fi, retro, stamped_
     *  _bolts and rotors_
-    *  _lowpoly for baking_
+    *  _lowpoly form for baking_
     *  _bugs fixes_
 
 * Known issues:
