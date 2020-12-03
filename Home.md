@@ -67,6 +67,13 @@ Wheel Generator - blender addon for fast and easily generate unique wheels with 
 ### Additional:
 * Blender versions 2.83+, 2.9+
 * Direction of rotation x+ (forward)
+* Upcoming features:
+    *  _disk and tyre types differentiation_  
+        *  _tyres types: sport, unroad_
+        *  _disks types: sport, military, ski-fi, retro, stamped_
+    *  _bolts and rotors_
+    *  _bugs fixes_
+
 * Known issues:
     *  _Using ctrl+z instantly after generation may crash blender. Please save your scene in time_
     *  _Sometimes "Apply changes" failed first time, please try it again_
