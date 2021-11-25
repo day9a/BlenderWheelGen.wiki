@@ -24,7 +24,7 @@ Wheel Generator - blender addon for fast and easily generate unique wheels with 
 * **Save in scene** or just move out wheel from center to save 
     *  _cannot edit geometry after save_
 
-![wheel menu](https://raw.githubusercontent.com/p47p47/cheats-repository/master/github/WheelGenGuidePics/2.jpg)
+![wheel menu](https://github.com/p47p47/Python/blob/main/github/WheelGenGuidePics/2.jpg)
 
 * Uncheck **Highpoly** to reduce polygons
 * Uncheck **Materials** to remove mats
@@ -34,7 +34,7 @@ Wheel Generator - blender addon for fast and easily generate unique wheels with 
     *  _switch on modifiers for best tyre and disk shading_
     *  _adjust modifiers and angles to get more sharper or more round disk edges_
 
-![](https://raw.githubusercontent.com/p47p47/cheats-repository/master/github/WheelGenGuidePics/5.jpg)
+![](https://github.com/p47p47/Python/blob/main/github/WheelGenGuidePics/5.jpg)
 
 * **Repeat last wheel** to make same wheel and edit it
     *  _it show up after save previous wheel_
@@ -57,24 +57,16 @@ Wheel Generator - blender addon for fast and easily generate unique wheels with 
  
  
 
-![](https://raw.githubusercontent.com/p47p47/cheats-repository/master/github/WheelGenGuidePics/3.jpg)
+![](https://github.com/p47p47/Python/blob/main/github/WheelGenGuidePics/3.jpg)
 
 
-![](https://raw.githubusercontent.com/p47p47/cheats-repository/master/github/WheelGenGuidePics/4.jpg)
+![](https://github.com/p47p47/Python/blob/main/github/WheelGenGuidePics/4.jpg)
 
 ***
 
 ### Additional:
 * Blender versions 2.83+, 2.9+
 * Direction of rotation x+ (forward)
-* Upcoming features:
-    *  _wheels types differentiation_  
-        *  _tyres types: sport, unroad_
-        *  _disks types: sport, military, ski-fi, retro, stamped_
-    *  _bolts and rotors_
-    *  _lowpoly form for baking_
-    *  _bugs fixes_
-
 * Known issues:
     *  _Using ctrl+z instantly after generation may crash blender. Please save your scene in time_
     *  _Sometimes "Apply changes" failed first time, please try it again_
