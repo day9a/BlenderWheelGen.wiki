@@ -9,7 +9,7 @@ Wheel Generator - blender addon for fast and easily generate unique wheels with 
 * Click on checkbox for activate addon
 * Check Wheel-menu on sidebar
 
-![](https://raw.githubusercontent.com/p47p47/cheats-repository/master/github/WheelGenGuidePics/1.jpg)
+![](https://github.com/p47p47/Python/blob/main/github/WheelGenGuidePics/1.jpg)
 
 * Getting started video: https://www.youtube.com/watch?v=ePZPkxoUPiI
 
