@@ -10,7 +10,6 @@ Wheel Generator - blender addon for fast and easily generate unique wheels with 
 * Check Wheel-menu on sidebar
 
 ![](https://github.com/p47p47/Python/blob/main/github/WheelGenGuidePics/1.jpg)
-
 ![](http://drive.google.com/uc?export=view&id=13cyvT_ejn8ZW0JsWMnIk6CBmk2GTe48K)
 
 * Getting started video: https://www.youtube.com/watch?v=ePZPkxoUPiI
@@ -27,6 +26,7 @@ Wheel Generator - blender addon for fast and easily generate unique wheels with 
     *  _cannot edit geometry after save_
 
 ![wheel menu](https://github.com/p47p47/Python/blob/main/github/WheelGenGuidePics/2.jpg)
+![](http://drive.google.com/uc?export=view&id=1RP9KmUiy2Wluxz-mcamYHtInhlBbp82w)
 
 * Uncheck **Highpoly** to reduce polygons
 * Uncheck **Materials** to remove mats
@@ -37,6 +37,7 @@ Wheel Generator - blender addon for fast and easily generate unique wheels with 
     *  _adjust modifiers and angles to get more sharper or more round disk edges_
 
 ![](https://github.com/p47p47/Python/blob/main/github/WheelGenGuidePics/5.jpg)
+![](http://drive.google.com/uc?export=view&id=1oT2oM3LzcU83e0pkz0nZMj11EWqEA8sn)
 
 * **Repeat last wheel** to make same wheel and edit it
     *  _it show up after save previous wheel_
@@ -60,9 +61,11 @@ Wheel Generator - blender addon for fast and easily generate unique wheels with 
  
 
 ![](https://github.com/p47p47/Python/blob/main/github/WheelGenGuidePics/3.jpg)
+![](http://drive.google.com/uc?export=view&id=1CPNPxFJPYvOqpaBPBvJv2YcTHgp2nzIA)
 
 
 ![](https://github.com/p47p47/Python/blob/main/github/WheelGenGuidePics/4.jpg)
+![](http://drive.google.com/uc?export=view&id=1pCvY2s1mW6UOl3zBVxIg3fxs7YdjXOXy)
 
 ***
 
